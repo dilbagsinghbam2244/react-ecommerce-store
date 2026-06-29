@@ -34,7 +34,7 @@ getData()
         <h1 className='text-3xl font-bold mb-6'>Products </h1>
         <div className='grid grid-cols-1 md:grid-cols-4 gap-6'>
        {
-        filteredProducts.map((product)=><ProductCard title={product.title} product={product} id={product.id} price={product.price} image={product.image}/>)
+        filteredProducts.map((product)=><ProductCard key={product.id}  title={product.title} product={product} id={product.id} price={product.price} image={product.image}/>)
        }
         </div>
     </div>

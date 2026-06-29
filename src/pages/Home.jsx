@@ -60,7 +60,7 @@ const Home = ({}) => {
         <section className='w-full max-w-6xl mx-auto px-4 py-12'>
             <h2 className='text-3xl font-bold text-center mb-8'>Featured Products</h2>
             <div className='grid grid-cols-2 md:grid-cols-4 gap-4'>
-        {featuredProducts.slice(0,4).map((product)=>(<div className='p-4 border shadow rounded-lg '>
+        {featuredProducts.slice(0,4).map((product)=>(<div key={product.id} className='p-4 border shadow rounded-lg '>
             <img className='object-contain overflow-hidden h-40 w-full' src={product.image}/>
            
             <h3 className='mt-3'>{product.title}</h3>
