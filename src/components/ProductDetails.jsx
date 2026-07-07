@@ -23,13 +23,13 @@ fetchProduct()
 
         
   return (
-   !product?<div className='pt-18'>Loading product....</div> :<div className='pt-26 grid md:grid-cols-2 max-w-6xl mx-auto items-center gap-10'>
+   !product?<div className='pt-18'>Loading product....</div> :<div className='pt-26 grid px-6 md:grid-cols-2 max-w-6xl mx-auto items-center gap-10'>
     <div >
-        <img className='h-96 w-full object-contain' src={product.image} alt="" />
+        <img className='md:h-96 h-60 w-full object-contain' src={product.image} alt="" />
     </div>
     <div>
-        <h1 className='text-3xl font-bold'>{product.title}</h1>
-        <p className='text-2xl text-green-600 font-bold mt-4'>${product.price}</p>
+        <h1 className='md:text-3xl text-xl font-bold'>{product.title}</h1>
+        <p className='md:text-2xl text-xl text-green-600 font-bold mt-4'>${product.price}</p>
         <p className='mt-4 text-gray-700'>{product.description}</p>
         <button onClick={()=>{
             addToCart(product)
