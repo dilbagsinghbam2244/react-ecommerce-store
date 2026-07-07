@@ -24,7 +24,7 @@ getData()
     <div className='p-18'>
         Loading products...
     </div>
-  ):  <div className='p-26'>
+  ):  <div className='pt-26 pl-8 pr-8'>
     <div>
     <input onChange={(e)=>{
         setSearch(e.target.value)

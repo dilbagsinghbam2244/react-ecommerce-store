@@ -15,8 +15,8 @@ const Home = ({}) => {
     console.log(featuredProducts.slice(0,4))
   return (
     <div>
-        <section className='px-4 justify-center flex items-center min-h-[40vh] '>
-            <div>
+        <section className='px-4 justify-center m flex items-center min-h-[40vh] '>
+            <div className='mt-18'>
                 <h1 className='mb-4 text-5xl font-bold'>Discover Amazing products</h1>
                 <p className='mb-6 text-gray-600 text-lg'>Shop the latest trends at the best prices.</p>
                 <Link to='/products' className='bg-black text-white rounded-lg px-6 py-3'>Shop Now</Link>
